@@ -1,6 +1,6 @@
  Welcome to the G7 wiki!
 # Welcome to the Engineering-Exploration
-## Guide Name : prof.Shishir patil sir
+## Guide Name : Prof.Shishir patil sir
 ## TEAM NO - G07
 |sno|name|Rno|Srn|Group no|ph.no|address|hobbies|image|
 |---|--------|---|------------|---|----------|-----------|--------|----------------------------------------|
