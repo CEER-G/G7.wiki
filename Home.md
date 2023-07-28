@@ -1,5 +1,5 @@
 # Welcome to the Engineering-Exploration
-## Guide Name : prof.shishir patil
+## Guide Name : prof.Shishir patil
 ## TEAM NO - G07
 |sno|name|Rno|Srn|Group no|ph.no|address|hobbies|image|
 |---|--------|---|------------|---|----------|-----------|--------|----------------------------------------|
